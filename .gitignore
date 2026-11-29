@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+.venv/
+.coverage
+.pytest_cache/
+*.log
+hardware.json
+pending.json
+*.desktop.local

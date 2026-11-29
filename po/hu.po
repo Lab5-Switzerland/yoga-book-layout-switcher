@@ -1,0 +1,329 @@
+# hu translations for Yoga Book Layout Switcher.
+msgid ""
+msgstr ""
+"Project-Id-Version: Yoga Book Layout Switcher\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: hu\n"
+"POT-Creation-Date: 2026-11-29 02:20+0000\n"
+"PO-Revision-Date: 2026-11-29 02:20+0000\n"
+"Last-Translator: Yoga Book Layout Switcher contributors\n"
+"Language-Team: hu\n"
+
+#: install-desktop.py:26
+msgid "The source path contains characters not supported in desktop entries."
+msgstr "A forráskód elérési útja az asztali bejegyzésekben nem támogatott karaktereket tartalmaz."
+
+#: install-desktop.py:33
+msgid "Yoga Book Layouts (Tray)"
+msgstr "Yoga Book – Kijelzőelrendezések (rendszertálca)"
+
+#: install-desktop.py:35 yoga_layouts/__main__.py:86 yoga_layouts/ui.py:132
+#: yoga_layouts/ui.py:314 yoga_layouts/ui.py:329
+msgid "Yoga Book Layouts"
+msgstr "Yoga Book – Kijelzőelrendezések"
+
+#: install-desktop.py:36
+msgid "Choose stacked, book or tent mode"
+msgstr "Válasszon egymás fölötti elrendezést, könyv módot vagy sátor módot"
+
+#. Translators: Keep Yoga and the semicolon separator, including the last semicolon.
+#: install-desktop.py:38
+msgid "Yoga;Layout;Display;Book;Tent;"
+msgstr "Yoga;Elrendezés;Kijelző;Könyv;Sátor;"
+
+#: install-desktop.py:64
+msgid "Do not run the installer with sudo."
+msgstr "Ne futtassa a telepítőt sudo használatával."
+
+#: install-desktop.py:67
+#, python-brace-format
+msgid "Run {command} first."
+msgstr "Először futtassa ezt: {command}."
+
+#: install-desktop.py:79
+#, python-brace-format
+msgid "The only supported option is {option}."
+msgstr "Az egyetlen támogatott kapcsoló: {option}."
+
+#: install-desktop.py:82
+#, python-brace-format
+msgid "Refusing to overwrite an unrelated file: {path}"
+msgstr "Az alkalmazáshoz nem tartozó fájl nem lesz felülírva: {path}"
+
+#: install-desktop.py:89
+#, python-brace-format
+msgid "Removed: {path}"
+msgstr "Eltávolítva: {path}"
+
+#: install-desktop.py:89
+#, python-brace-format
+msgid "Installed: {path}"
+msgstr "Telepítve: {path}"
+
+#: yoga_layouts/__main__.py:20
+msgid "Usage:"
+msgstr "Használat:"
+
+#: yoga_layouts/__main__.py:29
+msgid "Arguments"
+msgstr "Argumentumok"
+
+#: yoga_layouts/__main__.py:30
+msgid "Options"
+msgstr "Kapcsolók"
+
+#: yoga_layouts/__main__.py:31
+msgid "Show this help and exit."
+msgstr "E súgó megjelenítése és kilépés."
+
+#: yoga_layouts/__main__.py:36
+#, python-brace-format
+msgid "Invalid command or arguments: {details}"
+msgstr "Érvénytelen parancs vagy argumentumok: {details}"
+
+#: yoga_layouts/__main__.py:46
+msgid "Choose a display layout manually."
+msgstr "Válassza ki kézzel a kijelzőelrendezést."
+
+#: yoga_layouts/__main__.py:48
+msgid "Commands"
+msgstr "Parancsok"
+
+#. Translators: {command} is a literal shell command.
+#: yoga_layouts/__main__.py:64
+#, python-brace-format
+msgid "Switch to a working stacked layout before running {command}."
+msgstr "A(z) {command} futtatása előtt váltson működő, egymás fölötti elrendezésre."
+
+#: yoga_layouts/__main__.py:67
+msgid "Display pair saved locally. The display layout was not changed."
+msgstr "A kijelzőpár mentve ezen az eszközön. Az elrendezés nem változott."
+
+#. Translators: {keep} and {undo} are literal shell commands.
+#: yoga_layouts/__main__.py:78
+#, python-brace-format
+msgid "Preview active. Run {keep} to keep it or {undo} to restore the previous layout."
+msgstr "Aktív előnézet. A(z) {keep} megtartja az elrendezést, a(z) {undo} visszaállítja az előzőt."
+
+#: yoga_layouts/__main__.py:79
+msgid "This layout is already active."
+msgstr "Ez az elrendezés már aktív."
+
+#: yoga_layouts/__main__.py:81
+msgid "Done."
+msgstr "Kész."
+
+#: yoga_layouts/__main__.py:81
+msgid "No pending preview."
+msgstr "Nincs megerősítésre váró előnézet."
+
+#: yoga_layouts/plasma.py:39
+msgid "The firmware does not identify this device as a Lenovo Yoga Book 9/9i."
+msgstr "A firmware nem Lenovo Yoga Book 9/9i eszközként azonosítja ezt az eszközt."
+
+#: yoga_layouts/plasma.py:55
+msgid "KScreen output IDs are not unique or the configuration uses clones."
+msgstr "A KScreen kimeneti azonosítói nem egyediek, vagy a beállítás klónokat használ."
+
+#: yoga_layouts/plasma.py:65
+msgid "The mirror or its source is not uniquely identified and active."
+msgstr "A tükrözött kijelző vagy a forrása nem azonosítható egyértelműen, vagy nem aktív."
+
+#: yoga_layouts/plasma.py:99
+msgid "Start the app in a Plasma Wayland session without sudo."
+msgstr "Indítsa az alkalmazást Plasma Wayland-munkamenetben, sudo nélkül."
+
+#. Translators: {command} is a literal shell command.
+#: yoga_layouts/plasma.py:113
+#, python-brace-format
+msgid "No verified display pair was found. Run {command} in a working stacked layout first."
+msgstr "Nem található ellenőrzött kijelzőpár. Állítson be működő, egymás fölötti elrendezést, majd futtassa ezt: {command}."
+
+#: yoga_layouts/plasma.py:116
+msgid "The EDIDs do not match the locally verified display pair."
+msgstr "Az EDID-adatok nem egyeznek a helyben ellenőrzött kijelzőpárral."
+
+#: yoga_layouts/plasma.py:128
+#, python-brace-format
+msgid "{display}: display identity is not unique."
+msgstr "{display}: a kijelző nem azonosítható egyértelműen."
+
+#: yoga_layouts/plasma.py:131
+msgid "The two internal displays cannot be distinguished."
+msgstr "A két beépített kijelző nem különböztethető meg."
+
+#: yoga_layouts/plasma.py:161
+msgid "Display connections have changed."
+msgstr "A kijelzőcsatlakozások megváltoztak."
+
+#: yoga_layouts/plasma.py:164
+msgid "External or unknown displays detected. Connect only the two internal displays."
+msgstr "Külső vagy ismeretlen kijelzők észlelve. Csak a két beépített kijelző legyen csatlakoztatva."
+
+#: yoga_layouts/plasma.py:168
+#, python-brace-format
+msgid "Unsupported display mirroring: {details}"
+msgstr "Nem támogatott kijelzőtükrözés: {details}"
+
+#: yoga_layouts/plasma.py:178
+#, python-brace-format
+msgid "{display}: could not determine the display mode."
+msgstr "{display}: a megjelenítési mód nem állapítható meg."
+
+#: yoga_layouts/plasma.py:205
+#, python-brace-format
+msgid "{device}: unsupported input configuration."
+msgstr "{device}: nem támogatott beviteli beállítás."
+
+#: yoga_layouts/plasma.py:208
+#, python-brace-format
+msgid "{device}: the existing KWin mapping must point to {display}."
+msgstr "{device}: a meglévő KWin-hozzárendelésnek erre kell mutatnia: {display}."
+
+#: yoga_layouts/plasma.py:211
+#, python-brace-format
+msgid "{device}: incorrect KWin mapping."
+msgstr "{device}: hibás KWin-hozzárendelés."
+
+#: yoga_layouts/plasma.py:214
+msgid "Some touch or pen devices are missing. If you just logged in, wait a moment and try again."
+msgstr "Néhány érintő- vagy tolleszköz hiányzik. Ha most jelentkezett be, várjon egy kicsit, majd próbálja újra."
+
+#: yoga_layouts/plasma.py:241
+msgid "The display mode or scale changed. The layout was not overwritten."
+msgstr "A megjelenítési mód vagy a méretezés megváltozott. Az elrendezés nem lett felülírva."
+
+#: yoga_layouts/plasma.py:254
+msgid "KWin/KScreen did not fully apply the requested layout."
+msgstr "A KWin/KScreen nem alkalmazta teljes egészében a kért elrendezést."
+
+#: yoga_layouts/profiles.py:65
+msgid "Exactly two internal displays and at least one active display are required."
+msgstr "Pontosan két beépített kijelző szükséges, amelyek közül legalább egy aktív."
+
+#: yoga_layouts/profiles.py:67
+msgid "The four expected input devices are missing."
+msgstr "A négy várt beviteli eszköz hiányzik."
+
+#: yoga_layouts/profiles.py:71
+msgid "Unrecognized display settings; no changes made."
+msgstr "Ismeretlen kijelzőbeállítások. Nem történt módosítás."
+
+#: yoga_layouts/profiles.py:76
+msgid "Unknown or unsupported display mirroring."
+msgstr "Ismeretlen vagy nem támogatott kijelzőtükrözés."
+
+#: yoga_layouts/profiles.py:88
+msgid "Unknown layout. Choose a specific book or tent option."
+msgstr "Ismeretlen elrendezés. Válassza ki a könyv vagy sátor mód egyik változatát."
+
+#: yoga_layouts/transaction.py:82
+msgid "A layout preview is waiting for confirmation. Keep or undo it before changing layouts."
+msgstr "Egy előnézet megerősítésre vár. Az elrendezés váltása előtt tartsa meg vagy vonja vissza."
+
+#: yoga_layouts/transaction.py:101
+#, python-brace-format
+msgid "Layout change failed: {change}; rollback failed: {rollback}"
+msgstr "Az elrendezés módosítása sikertelen: {change}; a visszaállítás sikertelen: {rollback}"
+
+#. Translators: These are completed rotations, not commands to flip the image.
+#: yoga_layouts/ui.py:20
+msgid "Rotated left"
+msgstr "Balra forgatva"
+
+#: yoga_layouts/ui.py:20
+msgid "Rotated right"
+msgstr "Jobbra forgatva"
+
+#: yoga_layouts/ui.py:26 yoga_layouts/ui.py:156
+msgid "Stacked"
+msgstr "Egymás fölött"
+
+#: yoga_layouts/ui.py:28 yoga_layouts/ui.py:157
+msgid "Book mode"
+msgstr "Könyv mód"
+
+#: yoga_layouts/ui.py:29 yoga_layouts/ui.py:173
+msgid "Upper display"
+msgstr "Felső kijelző"
+
+#: yoga_layouts/ui.py:29 yoga_layouts/ui.py:174
+msgid "Lower display"
+msgstr "Alsó kijelző"
+
+#: yoga_layouts/ui.py:30
+msgid "Presentation"
+msgstr "Bemutató"
+
+#: yoga_layouts/ui.py:31 yoga_layouts/ui.py:158
+msgid "Tent mode"
+msgstr "Sátor mód"
+
+#: yoga_layouts/ui.py:31
+msgid "Custom"
+msgstr "Egyéni"
+
+#: yoga_layouts/ui.py:156
+msgid "Two displays, one above the other"
+msgstr "Két kijelző egymás fölött"
+
+#: yoga_layouts/ui.py:157
+msgid "Two portrait displays; choose a rotation"
+msgstr "Két álló kijelző; válassza ki az elforgatás irányát"
+
+#: yoga_layouts/ui.py:158
+msgid "Use one display or mirror both for a presentation"
+msgstr "Használjon egy kijelzőt, vagy tükrözze a képet mindkettőre bemutatóhoz"
+
+#: yoga_layouts/ui.py:175
+msgid "Mirror both displays (Presentation)"
+msgstr "Kép tükrözése mindkét kijelzőre (bemutató)"
+
+#: yoga_layouts/ui.py:176 yoga_layouts/ui.py:234
+msgid "Click a layout or press 1, 2 or 3 in this window."
+msgstr "Kattintson egy elrendezésre, vagy nyomja meg az 1, 2 vagy 3 gombot ebben az ablakban."
+
+#: yoga_layouts/ui.py:181
+msgid "Undo"
+msgstr "Visszavonás"
+
+#: yoga_layouts/ui.py:182
+msgid "Keep"
+msgstr "Megtartás"
+
+#: yoga_layouts/ui.py:209
+msgid "No change confirmed."
+msgstr "Nincs megerősített változtatás."
+
+#: yoga_layouts/ui.py:217
+#, python-brace-format
+msgid "Active: {profile} (manual selection)"
+msgstr "Aktív elrendezés: {profile} · Kézi választás"
+
+#: yoga_layouts/ui.py:272
+msgid "Preview ended."
+msgstr "Az előnézet véget ért."
+
+#. Translators: s is the unit symbol for seconds, including when {seconds} is 1.
+#: yoga_layouts/ui.py:276
+#, python-brace-format
+msgid "Keep this layout? The previous layout returns in {seconds} s."
+msgstr "Megtartja ezt az elrendezést? Az előző elrendezés {seconds} s múlva visszaáll."
+
+#: yoga_layouts/ui.py:326
+msgid "The system tray is unavailable. Open the app from the application launcher instead."
+msgstr "A rendszertálca nem érhető el. Nyissa meg az alkalmazást az alkalmazásindítóból."
+
+#: yoga_layouts/ui.py:329
+msgid "Click to choose a layout"
+msgstr "Kattintson az elrendezés kiválasztásához"
+
+#: yoga_layouts/ui.py:331
+msgid "Choose a layout..."
+msgstr "Elrendezés kiválasztása…"
+
+#: yoga_layouts/ui.py:332
+msgid "Quit"
+msgstr "Kilépés"

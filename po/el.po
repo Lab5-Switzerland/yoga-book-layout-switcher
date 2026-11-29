@@ -1,0 +1,329 @@
+# el translations for Yoga Book Layout Switcher.
+msgid ""
+msgstr ""
+"Project-Id-Version: Yoga Book Layout Switcher\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: el\n"
+"POT-Creation-Date: 2026-11-29 02:20+0000\n"
+"PO-Revision-Date: 2026-11-29 02:20+0000\n"
+"Last-Translator: Yoga Book Layout Switcher contributors\n"
+"Language-Team: el\n"
+
+#: install-desktop.py:26
+msgid "The source path contains characters not supported in desktop entries."
+msgstr "Η διαδρομή του πηγαίου κώδικα περιέχει χαρακτήρες που δεν υποστηρίζονται στα αρχεία εκκίνησης."
+
+#: install-desktop.py:33
+msgid "Yoga Book Layouts (Tray)"
+msgstr "Yoga Book – Διατάξεις οθονών (περιοχή ειδοποιήσεων)"
+
+#: install-desktop.py:35 yoga_layouts/__main__.py:86 yoga_layouts/ui.py:132
+#: yoga_layouts/ui.py:314 yoga_layouts/ui.py:329
+msgid "Yoga Book Layouts"
+msgstr "Yoga Book – Διατάξεις οθονών"
+
+#: install-desktop.py:36
+msgid "Choose stacked, book or tent mode"
+msgstr "Επιλέξτε διάταξη πάνω-κάτω, λειτουργία βιβλίου ή σκηνής"
+
+#. Translators: Keep Yoga and the semicolon separator, including the last semicolon.
+#: install-desktop.py:38
+msgid "Yoga;Layout;Display;Book;Tent;"
+msgstr "Yoga;Διάταξη;Οθόνη;Βιβλίο;Σκηνή;"
+
+#: install-desktop.py:64
+msgid "Do not run the installer with sudo."
+msgstr "Μην εκτελείτε το πρόγραμμα εγκατάστασης με sudo."
+
+#: install-desktop.py:67
+#, python-brace-format
+msgid "Run {command} first."
+msgstr "Εκτελέστε πρώτα {command}."
+
+#: install-desktop.py:79
+#, python-brace-format
+msgid "The only supported option is {option}."
+msgstr "Η μόνη υποστηριζόμενη επιλογή είναι {option}."
+
+#: install-desktop.py:82
+#, python-brace-format
+msgid "Refusing to overwrite an unrelated file: {path}"
+msgstr "Δεν θα αντικατασταθεί αρχείο που δεν ανήκει στην εφαρμογή: {path}"
+
+#: install-desktop.py:89
+#, python-brace-format
+msgid "Removed: {path}"
+msgstr "Αφαιρέθηκε: {path}"
+
+#: install-desktop.py:89
+#, python-brace-format
+msgid "Installed: {path}"
+msgstr "Εγκαταστάθηκε: {path}"
+
+#: yoga_layouts/__main__.py:20
+msgid "Usage:"
+msgstr "Χρήση:"
+
+#: yoga_layouts/__main__.py:29
+msgid "Arguments"
+msgstr "Ορίσματα"
+
+#: yoga_layouts/__main__.py:30
+msgid "Options"
+msgstr "Επιλογές"
+
+#: yoga_layouts/__main__.py:31
+msgid "Show this help and exit."
+msgstr "Εμφάνιση αυτής της βοήθειας και έξοδος."
+
+#: yoga_layouts/__main__.py:36
+#, python-brace-format
+msgid "Invalid command or arguments: {details}"
+msgstr "Μη έγκυρη εντολή ή ορίσματα: {details}"
+
+#: yoga_layouts/__main__.py:46
+msgid "Choose a display layout manually."
+msgstr "Επιλέξτε χειροκίνητα τη διάταξη των οθονών."
+
+#: yoga_layouts/__main__.py:48
+msgid "Commands"
+msgstr "Εντολές"
+
+#. Translators: {command} is a literal shell command.
+#: yoga_layouts/__main__.py:64
+#, python-brace-format
+msgid "Switch to a working stacked layout before running {command}."
+msgstr "Πριν εκτελέσετε {command}, επιλέξτε μια λειτουργική διάταξη με τη μία οθόνη πάνω από την άλλη."
+
+#: yoga_layouts/__main__.py:67
+msgid "Display pair saved locally. The display layout was not changed."
+msgstr "Το ζεύγος οθονών αποθηκεύτηκε τοπικά. Η διάταξη δεν άλλαξε."
+
+#. Translators: {keep} and {undo} are literal shell commands.
+#: yoga_layouts/__main__.py:78
+#, python-brace-format
+msgid "Preview active. Run {keep} to keep it or {undo} to restore the previous layout."
+msgstr "Η προεπισκόπηση είναι ενεργή. Εκτελέστε {keep} για να κρατήσετε τη διάταξη ή {undo} για επαναφορά της προηγούμενης."
+
+#: yoga_layouts/__main__.py:79
+msgid "This layout is already active."
+msgstr "Αυτή η διάταξη είναι ήδη ενεργή."
+
+#: yoga_layouts/__main__.py:81
+msgid "Done."
+msgstr "Ολοκληρώθηκε."
+
+#: yoga_layouts/__main__.py:81
+msgid "No pending preview."
+msgstr "Δεν εκκρεμεί προεπισκόπηση."
+
+#: yoga_layouts/plasma.py:39
+msgid "The firmware does not identify this device as a Lenovo Yoga Book 9/9i."
+msgstr "Το υλικολογισμικό δεν αναγνωρίζει τη συσκευή ως Lenovo Yoga Book 9/9i."
+
+#: yoga_layouts/plasma.py:55
+msgid "KScreen output IDs are not unique or the configuration uses clones."
+msgstr "Τα αναγνωριστικά εξόδων του KScreen δεν είναι μοναδικά ή η διαμόρφωση χρησιμοποιεί κλώνους."
+
+#: yoga_layouts/plasma.py:65
+msgid "The mirror or its source is not uniquely identified and active."
+msgstr "Η κατοπτρισμένη οθόνη ή η πηγή της δεν ταυτοποιήθηκε μοναδικά ή δεν είναι ενεργή."
+
+#: yoga_layouts/plasma.py:99
+msgid "Start the app in a Plasma Wayland session without sudo."
+msgstr "Εκκινήστε την εφαρμογή σε συνεδρία Plasma Wayland χωρίς sudo."
+
+#. Translators: {command} is a literal shell command.
+#: yoga_layouts/plasma.py:113
+#, python-brace-format
+msgid "No verified display pair was found. Run {command} in a working stacked layout first."
+msgstr "Δεν βρέθηκε επαληθευμένο ζεύγος οθονών. Επιλέξτε μια λειτουργική διάταξη πάνω-κάτω και εκτελέστε {command}."
+
+#: yoga_layouts/plasma.py:116
+msgid "The EDIDs do not match the locally verified display pair."
+msgstr "Τα δεδομένα EDID δεν αντιστοιχούν στο τοπικά επαληθευμένο ζεύγος οθονών."
+
+#: yoga_layouts/plasma.py:128
+#, python-brace-format
+msgid "{display}: display identity is not unique."
+msgstr "{display}: δεν ήταν δυνατή η μοναδική ταυτοποίηση της οθόνης."
+
+#: yoga_layouts/plasma.py:131
+msgid "The two internal displays cannot be distinguished."
+msgstr "Δεν είναι δυνατή η διάκριση μεταξύ των δύο ενσωματωμένων οθονών."
+
+#: yoga_layouts/plasma.py:161
+msgid "Display connections have changed."
+msgstr "Οι συνδέσεις των οθονών άλλαξαν."
+
+#: yoga_layouts/plasma.py:164
+msgid "External or unknown displays detected. Connect only the two internal displays."
+msgstr "Εντοπίστηκαν εξωτερικές ή άγνωστες οθόνες. Συνδέστε μόνο τις δύο ενσωματωμένες οθόνες."
+
+#: yoga_layouts/plasma.py:168
+#, python-brace-format
+msgid "Unsupported display mirroring: {details}"
+msgstr "Μη υποστηριζόμενος κατοπτρισμός οθονών: {details}"
+
+#: yoga_layouts/plasma.py:178
+#, python-brace-format
+msgid "{display}: could not determine the display mode."
+msgstr "{display}: δεν ήταν δυνατός ο προσδιορισμός της λειτουργίας προβολής."
+
+#: yoga_layouts/plasma.py:205
+#, python-brace-format
+msgid "{device}: unsupported input configuration."
+msgstr "{device}: μη υποστηριζόμενη ρύθμιση εισόδου."
+
+#: yoga_layouts/plasma.py:208
+#, python-brace-format
+msgid "{device}: the existing KWin mapping must point to {display}."
+msgstr "{device}: η υπάρχουσα αντιστοίχιση στο KWin πρέπει να δείχνει στην οθόνη {display}."
+
+#: yoga_layouts/plasma.py:211
+#, python-brace-format
+msgid "{device}: incorrect KWin mapping."
+msgstr "{device}: λανθασμένη αντιστοίχιση στο KWin."
+
+#: yoga_layouts/plasma.py:214
+msgid "Some touch or pen devices are missing. If you just logged in, wait a moment and try again."
+msgstr "Λείπουν ορισμένες συσκευές αφής ή γραφίδες. Αν μόλις συνδεθήκατε, περιμένετε λίγο και δοκιμάστε ξανά."
+
+#: yoga_layouts/plasma.py:241
+msgid "The display mode or scale changed. The layout was not overwritten."
+msgstr "Η λειτουργία προβολής ή η κλίμακα άλλαξε. Η διάταξη δεν αντικαταστάθηκε."
+
+#: yoga_layouts/plasma.py:254
+msgid "KWin/KScreen did not fully apply the requested layout."
+msgstr "Το KWin/KScreen δεν εφάρμοσε πλήρως τη ζητούμενη διάταξη."
+
+#: yoga_layouts/profiles.py:65
+msgid "Exactly two internal displays and at least one active display are required."
+msgstr "Απαιτούνται ακριβώς δύο ενσωματωμένες οθόνες, από τις οποίες τουλάχιστον μία πρέπει να είναι ενεργή."
+
+#: yoga_layouts/profiles.py:67
+msgid "The four expected input devices are missing."
+msgstr "Λείπουν οι τέσσερις αναμενόμενες συσκευές εισόδου."
+
+#: yoga_layouts/profiles.py:71
+msgid "Unrecognized display settings; no changes made."
+msgstr "Οι ρυθμίσεις οθόνης δεν αναγνωρίστηκαν. Δεν έγιναν αλλαγές."
+
+#: yoga_layouts/profiles.py:76
+msgid "Unknown or unsupported display mirroring."
+msgstr "Άγνωστος ή μη υποστηριζόμενος κατοπτρισμός οθονών."
+
+#: yoga_layouts/profiles.py:88
+msgid "Unknown layout. Choose a specific book or tent option."
+msgstr "Άγνωστη διάταξη. Επιλέξτε μια συγκεκριμένη παραλλαγή λειτουργίας βιβλίου ή σκηνής."
+
+#: yoga_layouts/transaction.py:82
+msgid "A layout preview is waiting for confirmation. Keep or undo it before changing layouts."
+msgstr "Μια προεπισκόπηση εκκρεμεί προς επιβεβαίωση. Διατηρήστε ή αναιρέστε τη διάταξη πριν την αλλάξετε."
+
+#: yoga_layouts/transaction.py:101
+#, python-brace-format
+msgid "Layout change failed: {change}; rollback failed: {rollback}"
+msgstr "Αποτυχία αλλαγής διάταξης: {change}· αποτυχία επαναφοράς: {rollback}"
+
+#. Translators: These are completed rotations, not commands to flip the image.
+#: yoga_layouts/ui.py:20
+msgid "Rotated left"
+msgstr "Με περιστροφή προς τα αριστερά"
+
+#: yoga_layouts/ui.py:20
+msgid "Rotated right"
+msgstr "Με περιστροφή προς τα δεξιά"
+
+#: yoga_layouts/ui.py:26 yoga_layouts/ui.py:156
+msgid "Stacked"
+msgstr "Η μία πάνω από την άλλη"
+
+#: yoga_layouts/ui.py:28 yoga_layouts/ui.py:157
+msgid "Book mode"
+msgstr "Λειτουργία βιβλίου"
+
+#: yoga_layouts/ui.py:29 yoga_layouts/ui.py:173
+msgid "Upper display"
+msgstr "Επάνω οθόνη"
+
+#: yoga_layouts/ui.py:29 yoga_layouts/ui.py:174
+msgid "Lower display"
+msgstr "Κάτω οθόνη"
+
+#: yoga_layouts/ui.py:30
+msgid "Presentation"
+msgstr "Παρουσίαση"
+
+#: yoga_layouts/ui.py:31 yoga_layouts/ui.py:158
+msgid "Tent mode"
+msgstr "Λειτουργία σκηνής"
+
+#: yoga_layouts/ui.py:31
+msgid "Custom"
+msgstr "Προσαρμοσμένη"
+
+#: yoga_layouts/ui.py:156
+msgid "Two displays, one above the other"
+msgstr "Δύο οθόνες, η μία πάνω από την άλλη"
+
+#: yoga_layouts/ui.py:157
+msgid "Two portrait displays; choose a rotation"
+msgstr "Δύο κατακόρυφες οθόνες· επιλέξτε κατεύθυνση περιστροφής"
+
+#: yoga_layouts/ui.py:158
+msgid "Use one display or mirror both for a presentation"
+msgstr "Χρησιμοποιήστε μία οθόνη ή προβάλετε την ίδια εικόνα και στις δύο για παρουσίαση"
+
+#: yoga_layouts/ui.py:175
+msgid "Mirror both displays (Presentation)"
+msgstr "Ίδια εικόνα και στις δύο οθόνες (παρουσίαση)"
+
+#: yoga_layouts/ui.py:176 yoga_layouts/ui.py:234
+msgid "Click a layout or press 1, 2 or 3 in this window."
+msgstr "Κάντε κλικ σε μια διάταξη ή πατήστε 1, 2 ή 3 σε αυτό το παράθυρο."
+
+#: yoga_layouts/ui.py:181
+msgid "Undo"
+msgstr "Αναίρεση"
+
+#: yoga_layouts/ui.py:182
+msgid "Keep"
+msgstr "Διατήρηση"
+
+#: yoga_layouts/ui.py:209
+msgid "No change confirmed."
+msgstr "Δεν επιβεβαιώθηκε αλλαγή."
+
+#: yoga_layouts/ui.py:217
+#, python-brace-format
+msgid "Active: {profile} (manual selection)"
+msgstr "Ενεργή διάταξη: {profile} · Χειροκίνητη επιλογή"
+
+#: yoga_layouts/ui.py:272
+msgid "Preview ended."
+msgstr "Η προεπισκόπηση έληξε."
+
+#. Translators: s is the unit symbol for seconds, including when {seconds} is 1.
+#: yoga_layouts/ui.py:276
+#, python-brace-format
+msgid "Keep this layout? The previous layout returns in {seconds} s."
+msgstr "Να διατηρηθεί αυτή η διάταξη; Η προηγούμενη θα επανέλθει σε {seconds} δευτ."
+
+#: yoga_layouts/ui.py:326
+msgid "The system tray is unavailable. Open the app from the application launcher instead."
+msgstr "Η περιοχή ειδοποιήσεων δεν είναι διαθέσιμη. Ανοίξτε την εφαρμογή από την εκκίνηση εφαρμογών."
+
+#: yoga_layouts/ui.py:329
+msgid "Click to choose a layout"
+msgstr "Κάντε κλικ για να επιλέξετε διάταξη"
+
+#: yoga_layouts/ui.py:331
+msgid "Choose a layout..."
+msgstr "Επιλογή διάταξης…"
+
+#: yoga_layouts/ui.py:332
+msgid "Quit"
+msgstr "Έξοδος"

@@ -1,0 +1,6 @@
+#!/bin/sh
+set -eu
+# Resolve Python imports from this checkout, not the caller's working directory.
+here=$(CDPATH= cd -- "$(dirname -- "$0")" && pwd -P)
+cd -- "$here"
+exec /usr/bin/python3 -B -m yoga_layouts "$@"

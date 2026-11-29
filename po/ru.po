@@ -1,0 +1,329 @@
+# ru translations for Yoga Book Layout Switcher.
+msgid ""
+msgstr ""
+"Project-Id-Version: Yoga Book Layout Switcher\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: ru\n"
+"POT-Creation-Date: 2026-11-29 02:20+0000\n"
+"PO-Revision-Date: 2026-11-29 02:20+0000\n"
+"Last-Translator: Yoga Book Layout Switcher contributors\n"
+"Language-Team: ru\n"
+
+#: install-desktop.py:26
+msgid "The source path contains characters not supported in desktop entries."
+msgstr "Путь к исходному коду содержит символы, которые не поддерживаются в файлах запуска приложений."
+
+#: install-desktop.py:33
+msgid "Yoga Book Layouts (Tray)"
+msgstr "Yoga Book — Расположение экранов (системный лоток)"
+
+#: install-desktop.py:35 yoga_layouts/__main__.py:86 yoga_layouts/ui.py:132
+#: yoga_layouts/ui.py:314 yoga_layouts/ui.py:329
+msgid "Yoga Book Layouts"
+msgstr "Yoga Book — Расположение экранов"
+
+#: install-desktop.py:36
+msgid "Choose stacked, book or tent mode"
+msgstr "Выбор расположения друг над другом, режима книги или палатки"
+
+#. Translators: Keep Yoga and the semicolon separator, including the last semicolon.
+#: install-desktop.py:38
+msgid "Yoga;Layout;Display;Book;Tent;"
+msgstr "Yoga;Расположение;Экран;Книга;Палатка;"
+
+#: install-desktop.py:64
+msgid "Do not run the installer with sudo."
+msgstr "Не запускайте установщик через sudo."
+
+#: install-desktop.py:67
+#, python-brace-format
+msgid "Run {command} first."
+msgstr "Сначала выполните {command}."
+
+#: install-desktop.py:79
+#, python-brace-format
+msgid "The only supported option is {option}."
+msgstr "Поддерживается только параметр {option}."
+
+#: install-desktop.py:82
+#, python-brace-format
+msgid "Refusing to overwrite an unrelated file: {path}"
+msgstr "Файл не относится к приложению и не будет перезаписан: {path}"
+
+#: install-desktop.py:89
+#, python-brace-format
+msgid "Removed: {path}"
+msgstr "Удалено: {path}"
+
+#: install-desktop.py:89
+#, python-brace-format
+msgid "Installed: {path}"
+msgstr "Установлено: {path}"
+
+#: yoga_layouts/__main__.py:20
+msgid "Usage:"
+msgstr "Использование:"
+
+#: yoga_layouts/__main__.py:29
+msgid "Arguments"
+msgstr "Аргументы"
+
+#: yoga_layouts/__main__.py:30
+msgid "Options"
+msgstr "Параметры"
+
+#: yoga_layouts/__main__.py:31
+msgid "Show this help and exit."
+msgstr "Показать эту справку и выйти."
+
+#: yoga_layouts/__main__.py:36
+#, python-brace-format
+msgid "Invalid command or arguments: {details}"
+msgstr "Недопустимая команда или аргументы: {details}"
+
+#: yoga_layouts/__main__.py:46
+msgid "Choose a display layout manually."
+msgstr "Выберите расположение экранов вручную."
+
+#: yoga_layouts/__main__.py:48
+msgid "Commands"
+msgstr "Команды"
+
+#. Translators: {command} is a literal shell command.
+#: yoga_layouts/__main__.py:64
+#, python-brace-format
+msgid "Switch to a working stacked layout before running {command}."
+msgstr "Перед запуском {command} выберите рабочее расположение экранов друг над другом."
+
+#: yoga_layouts/__main__.py:67
+msgid "Display pair saved locally. The display layout was not changed."
+msgstr "Пара экранов сохранена на этом устройстве. Расположение не изменилось."
+
+#. Translators: {keep} and {undo} are literal shell commands.
+#: yoga_layouts/__main__.py:78
+#, python-brace-format
+msgid "Preview active. Run {keep} to keep it or {undo} to restore the previous layout."
+msgstr "Предварительный просмотр активен. Выполните {keep}, чтобы сохранить расположение, или {undo}, чтобы вернуть предыдущее."
+
+#: yoga_layouts/__main__.py:79
+msgid "This layout is already active."
+msgstr "Это расположение уже активно."
+
+#: yoga_layouts/__main__.py:81
+msgid "Done."
+msgstr "Готово."
+
+#: yoga_layouts/__main__.py:81
+msgid "No pending preview."
+msgstr "Нет предварительного просмотра, ожидающего подтверждения."
+
+#: yoga_layouts/plasma.py:39
+msgid "The firmware does not identify this device as a Lenovo Yoga Book 9/9i."
+msgstr "Микропрограмма не определяет устройство как Lenovo Yoga Book 9/9i."
+
+#: yoga_layouts/plasma.py:55
+msgid "KScreen output IDs are not unique or the configuration uses clones."
+msgstr "Идентификаторы выходов KScreen не уникальны или конфигурация использует клонированные выходы."
+
+#: yoga_layouts/plasma.py:65
+msgid "The mirror or its source is not uniquely identified and active."
+msgstr "Дублируемый экран или его источник не определён однозначно или не активен."
+
+#: yoga_layouts/plasma.py:99
+msgid "Start the app in a Plasma Wayland session without sudo."
+msgstr "Запустите приложение в сеансе Plasma Wayland без sudo."
+
+#. Translators: {command} is a literal shell command.
+#: yoga_layouts/plasma.py:113
+#, python-brace-format
+msgid "No verified display pair was found. Run {command} in a working stacked layout first."
+msgstr "Не найдена проверенная пара экранов. Установите рабочее расположение экранов друг над другом и выполните {command}."
+
+#: yoga_layouts/plasma.py:116
+msgid "The EDIDs do not match the locally verified display pair."
+msgstr "Данные EDID не соответствуют паре экранов, проверенной на этом устройстве."
+
+#: yoga_layouts/plasma.py:128
+#, python-brace-format
+msgid "{display}: display identity is not unique."
+msgstr "{display}: не удалось однозначно идентифицировать экран."
+
+#: yoga_layouts/plasma.py:131
+msgid "The two internal displays cannot be distinguished."
+msgstr "Не удаётся различить два встроенных экрана."
+
+#: yoga_layouts/plasma.py:161
+msgid "Display connections have changed."
+msgstr "Подключения экранов изменились."
+
+#: yoga_layouts/plasma.py:164
+msgid "External or unknown displays detected. Connect only the two internal displays."
+msgstr "Обнаружены внешние или неизвестные экраны. Подключите только два встроенных экрана."
+
+#: yoga_layouts/plasma.py:168
+#, python-brace-format
+msgid "Unsupported display mirroring: {details}"
+msgstr "Неподдерживаемое дублирование экранов: {details}"
+
+#: yoga_layouts/plasma.py:178
+#, python-brace-format
+msgid "{display}: could not determine the display mode."
+msgstr "{display}: не удалось определить режим экрана."
+
+#: yoga_layouts/plasma.py:205
+#, python-brace-format
+msgid "{device}: unsupported input configuration."
+msgstr "{device}: неподдерживаемая конфигурация ввода."
+
+#: yoga_layouts/plasma.py:208
+#, python-brace-format
+msgid "{device}: the existing KWin mapping must point to {display}."
+msgstr "{device}: существующее сопоставление в KWin должно указывать на {display}."
+
+#: yoga_layouts/plasma.py:211
+#, python-brace-format
+msgid "{device}: incorrect KWin mapping."
+msgstr "{device}: неверное сопоставление в KWin."
+
+#: yoga_layouts/plasma.py:214
+msgid "Some touch or pen devices are missing. If you just logged in, wait a moment and try again."
+msgstr "Не найдены некоторые сенсорные устройства или стилусы. Если вы только что вошли в систему, подождите немного и повторите попытку."
+
+#: yoga_layouts/plasma.py:241
+msgid "The display mode or scale changed. The layout was not overwritten."
+msgstr "Режим экрана или масштаб изменился. Расположение не было перезаписано."
+
+#: yoga_layouts/plasma.py:254
+msgid "KWin/KScreen did not fully apply the requested layout."
+msgstr "KWin/KScreen не удалось полностью применить выбранное расположение."
+
+#: yoga_layouts/profiles.py:65
+msgid "Exactly two internal displays and at least one active display are required."
+msgstr "Требуются ровно два встроенных экрана, хотя бы один из которых должен быть активен."
+
+#: yoga_layouts/profiles.py:67
+msgid "The four expected input devices are missing."
+msgstr "Не найдены четыре ожидаемых устройства ввода."
+
+#: yoga_layouts/profiles.py:71
+msgid "Unrecognized display settings; no changes made."
+msgstr "Настройки экранов не распознаны. Изменения не внесены."
+
+#: yoga_layouts/profiles.py:76
+msgid "Unknown or unsupported display mirroring."
+msgstr "Неизвестный или неподдерживаемый режим дублирования экранов."
+
+#: yoga_layouts/profiles.py:88
+msgid "Unknown layout. Choose a specific book or tent option."
+msgstr "Неизвестное расположение. Выберите конкретный вариант режима книги или палатки."
+
+#: yoga_layouts/transaction.py:82
+msgid "A layout preview is waiting for confirmation. Keep or undo it before changing layouts."
+msgstr "Предварительный просмотр ожидает подтверждения. Сохраните или отмените его перед сменой расположения."
+
+#: yoga_layouts/transaction.py:101
+#, python-brace-format
+msgid "Layout change failed: {change}; rollback failed: {rollback}"
+msgstr "Не удалось изменить расположение: {change}; не удалось восстановить предыдущее: {rollback}"
+
+#. Translators: These are completed rotations, not commands to flip the image.
+#: yoga_layouts/ui.py:20
+msgid "Rotated left"
+msgstr "Поворот влево"
+
+#: yoga_layouts/ui.py:20
+msgid "Rotated right"
+msgstr "Поворот вправо"
+
+#: yoga_layouts/ui.py:26 yoga_layouts/ui.py:156
+msgid "Stacked"
+msgstr "Друг над другом"
+
+#: yoga_layouts/ui.py:28 yoga_layouts/ui.py:157
+msgid "Book mode"
+msgstr "Режим книги"
+
+#: yoga_layouts/ui.py:29 yoga_layouts/ui.py:173
+msgid "Upper display"
+msgstr "Верхний экран"
+
+#: yoga_layouts/ui.py:29 yoga_layouts/ui.py:174
+msgid "Lower display"
+msgstr "Нижний экран"
+
+#: yoga_layouts/ui.py:30
+msgid "Presentation"
+msgstr "Презентация"
+
+#: yoga_layouts/ui.py:31 yoga_layouts/ui.py:158
+msgid "Tent mode"
+msgstr "Режим палатки"
+
+#: yoga_layouts/ui.py:31
+msgid "Custom"
+msgstr "Пользовательское"
+
+#: yoga_layouts/ui.py:156
+msgid "Two displays, one above the other"
+msgstr "Два экрана, один над другим"
+
+#: yoga_layouts/ui.py:157
+msgid "Two portrait displays; choose a rotation"
+msgstr "Два вертикальных экрана; выберите направление поворота"
+
+#: yoga_layouts/ui.py:158
+msgid "Use one display or mirror both for a presentation"
+msgstr "Используйте один экран или дублируйте изображение на обоих для презентации"
+
+#: yoga_layouts/ui.py:175
+msgid "Mirror both displays (Presentation)"
+msgstr "Дублировать изображение на обоих экранах (презентация)"
+
+#: yoga_layouts/ui.py:176 yoga_layouts/ui.py:234
+msgid "Click a layout or press 1, 2 or 3 in this window."
+msgstr "Нажмите на вариант расположения или используйте клавиши 1, 2 или 3 в этом окне."
+
+#: yoga_layouts/ui.py:181
+msgid "Undo"
+msgstr "Отменить"
+
+#: yoga_layouts/ui.py:182
+msgid "Keep"
+msgstr "Сохранить"
+
+#: yoga_layouts/ui.py:209
+msgid "No change confirmed."
+msgstr "Изменения не подтверждены."
+
+#: yoga_layouts/ui.py:217
+#, python-brace-format
+msgid "Active: {profile} (manual selection)"
+msgstr "Активное расположение: {profile} · Ручной выбор"
+
+#: yoga_layouts/ui.py:272
+msgid "Preview ended."
+msgstr "Предварительный просмотр завершён."
+
+#. Translators: s is the unit symbol for seconds, including when {seconds} is 1.
+#: yoga_layouts/ui.py:276
+#, python-brace-format
+msgid "Keep this layout? The previous layout returns in {seconds} s."
+msgstr "Сохранить это расположение? Предыдущее будет восстановлено через {seconds} с."
+
+#: yoga_layouts/ui.py:326
+msgid "The system tray is unavailable. Open the app from the application launcher instead."
+msgstr "Системный лоток недоступен. Откройте приложение из меню приложений."
+
+#: yoga_layouts/ui.py:329
+msgid "Click to choose a layout"
+msgstr "Нажмите, чтобы выбрать расположение"
+
+#: yoga_layouts/ui.py:331
+msgid "Choose a layout..."
+msgstr "Выбрать расположение…"
+
+#: yoga_layouts/ui.py:332
+msgid "Quit"
+msgstr "Выйти"
