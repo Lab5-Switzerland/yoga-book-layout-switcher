@@ -1,8 +1,19 @@
 # Yoga Book Layout Switcher
 
-A manual display-layout selector for the Lenovo Yoga Book 9/9i on KDE Plasma Wayland. Tested on the Gen 8 (`82YQ`, `13IRU8`) with Kubuntu 26.10 and Plasma/KWin 6.7.5. Moving or folding the device does not trigger a layout change.
+Switch your Lenovo Yoga Book 9/9i between stacked, book and tent layouts from the system tray on KDE Plasma Wayland. If you don't confirm a change within 10 seconds, the app restores the previous layout.
 
-**Trying another generation?** The app checks for the Yoga Book 9/9i family, not a specific generation or machine type. Gen 9 and 10 are welcome to try the setup below; neither has been verified on real hardware with this app. It stops if the expected displays or separate touch and pen devices are missing or incorrectly mapped. Kubuntu 26.04 LTS is also untested. The full path expects `kscreen-doctor` from libkscreen 6.7 or newer; older versions can lack the command to change the automatic rotation policy, even when mirroring is available.
+<p>
+  <a href="docs/screenshots/layout-chooser.png"><img src="docs/screenshots/layout-chooser.png" width="510" alt="Layout chooser with Stacked active and Book mode and Tent mode available"></a>
+</p>
+<p>
+  <a href="docs/screenshots/tray-icon.png"><img src="docs/screenshots/tray-icon.png" width="300" alt="The switcher's monitor icon highlighted in the Plasma system tray"></a>
+</p>
+<p>
+  <a href="docs/screenshots/book-mode.png"><img src="docs/screenshots/book-mode.png" width="370" alt="Book mode menu with Rotated left and Rotated right options"></a>
+  <a href="docs/screenshots/tent-mode.png"><img src="docs/screenshots/tent-mode.png" width="370" alt="Tent mode menu: use the upper display, the lower display, or mirror both for a presentation"></a>
+</p>
+
+[Download the latest release](https://github.com/Lab5-Switzerland/yoga-book-layout-switcher/releases/latest) · [Installation](#install-from-this-checkout)
 
 ## Usage
 
@@ -13,6 +24,12 @@ Open **Yoga Book Layouts** from Plasma's application launcher, search for it wit
 - **Tent mode**: choose the upper panel, lower panel, or **Mirror both displays (Presentation)**. A single-panel choice disables the other panel and its input devices. In presentation mode both faces show the same logical desktop in readable orientation; it does not create a second extended desktop or reflect letters. No automatic tent detection.
 
 A change is a 10-second preview. Select **Keep** to keep it or **Undo** to restore the previous layout. If unconfirmed, a separate process in the same desktop session reapplies the previous layout even if the menu process exits. A logout/reboot during a preview may interrupt that process; after signing in, open the selector to undo the pending preview or run `./yoga-layout undo`. No rotation sensor is used; applying a profile switches off native rotation policy for both internal outputs. The app handles internal KWin replication, but refuses unknown replication arrangements and external connected monitors rather than overwriting them.
+
+## Compatibility
+
+- **Tested:** Yoga Book 9/9i Gen 8 (`82YQ`, `13IRU8`), Kubuntu 26.10, Plasma/KWin 6.7.5 on Wayland.
+- **Not yet verified:** Yoga Book Gen 9 and Gen 10, and Kubuntu 26.04 LTS. The app checks for the Yoga Book 9/9i family, not a specific generation. It stops if it can't find the expected displays or verify the separate touch and pen mappings.
+- **KScreen:** Full functionality expects `kscreen-doctor` from libkscreen 6.7 or newer. Older versions can support mirroring but lack the command to change the automatic rotation policy.
 
 ## Languages
 
